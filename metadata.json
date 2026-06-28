@@ -1,0 +1,6 @@
+{
+  "name": "Asli Zaiqa Foods",
+  "description": "Premium e-commerce application for Asli Zaiqa Foods, offering luxury Indian spices, real-time tracking, masala quantity calculators, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

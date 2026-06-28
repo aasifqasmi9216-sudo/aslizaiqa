@@ -1,0 +1,33 @@
+{
+  "project_info": {
+    "project_number": "942671916169",
+    "project_id": "aslizaiqafood",
+    "storage_bucket": "aslizaiqafood.firebasestorage.app",
+    "database_url": "https://aslizaiqafood-default-rtdb.firebaseio.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:942671916169:android:dfbc77a16e788c0b2f0a58",
+        "android_client_info": {
+          "package_name": "com.aistudio.aslizaiqa.ptqmkr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhJ7Rl6zjoqoYh2xkoloJIqw4gly6nOdY"
+        }
+      ],
+      "services": {
+        "appcheck_service": {
+          "status": 1
+        },
+        "analytics_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
